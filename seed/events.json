@@ -1,0 +1,257 @@
+[
+  {
+    "id": 1,
+    "title": "Mangunyo Forest, Aberdares",
+    "date": "Dec 6",
+    "location": "Aberdares National Park",
+    "type": "Hiking",
+    "price": "Ksh.3,850",
+    "seats": 4,
+    "image": "/images/events/Alpha-1.jpeg",
+    "slug": "mangunyo-forest-aberdares",
+    "driveDuration": "3-4 hours from Nairobi",
+    "hikingDistance": "10-12 km round trip",
+    "difficulty": "Moderate",
+    "hikingHours": "5-6 hours",
+    "departureTime": "6:00 AM from Nairobi",
+    "returnTime": "7:00 PM back to Nairobi",
+    "whatToWear": [
+      "Hiking boots or sturdy shoes",
+      "Comfortable hiking pants",
+      "Moisture-wicking t-shirt",
+      "Warm fleece jacket",
+      "Rain jacket (weather dependent)",
+      "Hat and sunglasses"
+    ],
+    "itemsToCarry": [
+      "2-3 liters of water",
+      "Packed lunch and snacks",
+      "Personal medication",
+      "Sunscreen and insect repellent",
+      "Camera or smartphone",
+      "Extra pair of socks"
+    ],
+    "inclusives": [
+      "Transport from Nairobi and back",
+      "Professional guide fees",
+      "Wolf Pack badge",
+      "First aid medic",
+      "Professional photographer",
+      "Park entry fees"
+    ],
+    "pickPoints": [
+      "Nairobi CBD - 6:00 AM",
+      "Westlands - 6:15 AM",
+      "Thika Road Mall - 6:30 AM"
+    ],
+    "description": "Explore the lush Mangunyo Forest in the Aberdares Range, known for its beautiful waterfalls, diverse birdlife, and stunning views. This moderate hike is perfect for nature lovers."
+  },
+  {
+    "id": 2,
+    "title": "Mt. Ol Doinyo Lengai",
+    "date": "Dec 12-14",
+    "location": "Tanzania",
+    "type": "Adventure",
+    "price": "Ksh.54,900",
+    "seats": 8,
+    "image": "/images/events/Alpha-2.jpeg",
+    "slug": "mt-ol-doinyo-lengai",
+    "driveDuration": "6-7 hours from Nairobi to Lake Natron",
+    "hikingDistance": "15 km round trip",
+    "difficulty": "Challenging",
+    "hikingHours": "8-10 hours",
+    "departureTime": "5:00 AM from Nairobi",
+    "returnTime": "2nd day - 4:00 PM",
+    "whatToWear": [
+      "Sturdy hiking boots",
+      "Thermal layers",
+      "Windproof jacket",
+      "Headlamp for night hike",
+      "Warm gloves",
+      "Balaclava or neck gaiter"
+    ],
+    "itemsToCarry": [
+      "4-5 liters of water",
+      "High-energy snacks",
+      "Trekking poles",
+      "Sleeping bag for overnight",
+      "Portable charger",
+      "Personal hygiene items"
+    ],
+    "inclusives": [
+      "All transportation",
+      "Professional mountain guides",
+      "Accommodation",
+      "All meals during the trip",
+      "Park fees and permits",
+      "Emergency oxygen"
+    ],
+    "pickPoints": [
+      "Nairobi CBD - 5:00 AM",
+      "Jomo Kenyatta Airport - 5:30 AM"
+    ],
+    "description": "Conquer the \"Mountain of God\" - Ol Doinyo Lengai, an active volcano in Tanzania. Experience the unique adventure of hiking at night to reach the summit at sunrise."
+  },
+  {
+    "id": 3,
+    "title": "Chyulu Hills",
+    "date": "Dec 22-23",
+    "location": "Amboselli",
+    "type": "Wildlife",
+    "price": "Ksh.15,000",
+    "seats": 2,
+    "image": "/images/events/Alpha-3.jpeg",
+    "slug": "chyulu-hills",
+    "driveDuration": "4-5 hours from Nairobi",
+    "hikingDistance": "8-10 km",
+    "difficulty": "Easy",
+    "hikingHours": "3-4 hours",
+    "departureTime": "7:00 AM from Nairobi",
+    "returnTime": "6:00 PM",
+    "whatToWear": [
+      "Comfortable hiking shoes",
+      "Light clothing",
+      "Hat and sunglasses",
+      "Rain jacket"
+    ],
+    "itemsToCarry": [
+      "2 liters of water",
+      "Snacks",
+      "Camera",
+      "Binoculars"
+    ],
+    "inclusives": [
+      "Transport",
+      "Guide fees",
+      "Park entry",
+      "Lunch"
+    ],
+    "pickPoints": [
+      "Nairobi CBD - 7:00 AM",
+      "TRM - 7:15 AM"
+    ],
+    "description": "Experience the beautiful Chyulu Hills with stunning views and wildlife sightings."
+  },
+  {
+    "id": 4,
+    "title": "Photography Workshop",
+    "date": "Oct 3-8",
+    "location": "Amboseli",
+    "type": "Workshop",
+    "price": "Contact for Price",
+    "seats": 10,
+    "image": "/images/events/Alpha-4.jpeg",
+    "slug": "photography-workshop",
+    "driveDuration": "4 hours from Nairobi",
+    "hikingDistance": "Varies",
+    "difficulty": "Easy",
+    "hikingHours": "Flexible",
+    "departureTime": "6:00 AM from Nairobi",
+    "returnTime": "6:00 PM daily",
+    "whatToWear": [
+      "Comfortable clothing",
+      "Hat",
+      "Sunscreen"
+    ],
+    "itemsToCarry": [
+      "Camera equipment",
+      "Laptop for editing",
+      "Notebook",
+      "Water"
+    ],
+    "inclusives": [
+      "Transport",
+      "Professional photography instructor",
+      "Park entry fees",
+      "Accommodation",
+      "Meals"
+    ],
+    "pickPoints": [
+      "Nairobi CBD - 6:00 AM",
+      "Airport - 5:30 AM"
+    ],
+    "description": "Learn wildlife photography from professional photographers in the stunning Amboseli landscape."
+  },
+  {
+    "id": 5,
+    "title": "Maasai Mara Safari",
+    "date": "Jan 15-18",
+    "location": "Narok",
+    "type": "Wildlife",
+    "price": "Ksh.22,500",
+    "seats": 6,
+    "image": "/images/events/Alpha-5.jpeg",
+    "slug": "maasai-mara-safari",
+    "driveDuration": "5-6 hours from Nairobi",
+    "hikingDistance": "N/A",
+    "difficulty": "Easy",
+    "hikingHours": "Game drives only",
+    "departureTime": "7:00 AM from Nairobi",
+    "returnTime": "4th day - 6:00 PM",
+    "whatToWear": [
+      "Comfortable clothing",
+      "Warm jacket for mornings",
+      "Hat",
+      "Sunglasses"
+    ],
+    "itemsToCarry": [
+      "Camera",
+      "Binoculars",
+      "Sunscreen",
+      "Personal items"
+    ],
+    "inclusives": [
+      "Transport in 4x4",
+      "Accommodation",
+      "All meals",
+      "Park fees",
+      "Professional guide"
+    ],
+    "pickPoints": [
+      "Nairobi CBD - 7:00 AM"
+    ],
+    "description": "Experience the world-famous Maasai Mara with its abundant wildlife and stunning landscapes."
+  },
+  {
+    "id": 6,
+    "title": "Mt. Kenya Summit",
+    "date": "Feb 5-7",
+    "location": "Nyeri",
+    "type": "Hiking",
+    "price": "Ksh.18,900",
+    "seats": 3,
+    "image": "/images/events/Alpha-6.jpeg",
+    "slug": "mt-kenya-summit",
+    "driveDuration": "3-4 hours from Nairobi",
+    "hikingDistance": "20 km",
+    "difficulty": "Challenging",
+    "hikingHours": "6-8 hours per day",
+    "departureTime": "6:00 AM from Nairobi",
+    "returnTime": "3rd day - 8:00 PM",
+    "whatToWear": [
+      "Warm layers",
+      "Waterproof jacket",
+      "Hiking boots",
+      "Gloves",
+      "Warm hat"
+    ],
+    "itemsToCarry": [
+      "Trekking poles",
+      "Headlamp",
+      "Sleeping bag",
+      "Water bottles",
+      "High-energy snacks"
+    ],
+    "inclusives": [
+      "Transport",
+      "Mountain guide",
+      "Park fees",
+      "Accommodation in huts",
+      "Meals during trek"
+    ],
+    "pickPoints": [
+      "Nairobi CBD - 6:00 AM"
+    ],
+    "description": "Summit Mount Kenya, Africa's second-highest peak, with experienced guides."
+  }
+]

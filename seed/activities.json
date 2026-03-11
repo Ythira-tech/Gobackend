@@ -1,0 +1,128 @@
+[
+  {
+    "id": 1,
+    "title": "Mountain Hiking",
+    "image": "/images/activities/Alpha-1.jpeg",
+    "category": "hiking",
+    "featured": true
+  },
+  {
+    "id": 2,
+    "title": "Forest Trails",
+    "image": "/images/activities/Alpha-2.jpeg",
+    "category": "hiking",
+    "featured": false
+  },
+  {
+    "id": 3,
+    "title": "Volcano Trekking",
+    "image": "/images/activities/Alpha-3.jpeg",
+    "category": "hiking",
+    "featured": false
+  },
+  {
+    "id": 4,
+    "title": "White Water Rafting",
+    "image": "/images/activities/Alpha-4.jpeg",
+    "category": "rafting",
+    "featured": true
+  },
+  {
+    "id": 5,
+    "title": "River Rapids",
+    "image": "/images/activities/Alpha-5.jpeg",
+    "category": "rafting",
+    "featured": false
+  },
+  {
+    "id": 6,
+    "title": "Kayaking Adventures",
+    "image": "/images/activities/Alpha-6.jpeg",
+    "category": "rafting",
+    "featured": false
+  },
+  {
+    "id": 7,
+    "title": "Safari Game Drives",
+    "image": "/images/activities/Alpha-7.jpeg",
+    "category": "wildlife",
+    "featured": true
+  },
+  {
+    "id": 8,
+    "title": "Bird Watching",
+    "image": "/images/activities/Alpha-1.jpeg",
+    "category": "wildlife",
+    "featured": false
+  },
+  {
+    "id": 9,
+    "title": "Wildlife Tracking",
+    "image": "/images/activities/Alpha-2.jpeg",
+    "category": "wildlife",
+    "featured": false
+  },
+  {
+    "id": 10,
+    "title": "Forest Zip Line",
+    "image": "/images/activities/Alpha-3.jpeg",
+    "category": "ziplining",
+    "featured": true
+  },
+  {
+    "id": 11,
+    "title": "Canopy Tours",
+    "image": "/images/activities/Alpha-4.jpeg",
+    "category": "ziplining",
+    "featured": false
+  },
+  {
+    "id": 12,
+    "title": "Aerial Adventures",
+    "image": "/images/activities/Alpha-5.jpeg",
+    "category": "ziplining",
+    "featured": false
+  },
+  {
+    "id": 13,
+    "title": "Beach Swimming",
+    "image": "/images/activities/Alpha-6.jpeg",
+    "category": "swimming",
+    "featured": true
+  },
+  {
+    "id": 14,
+    "title": "Waterfall Dips",
+    "image": "/images/activities/Alpha-7.jpeg",
+    "category": "swimming",
+    "featured": false
+  },
+  {
+    "id": 15,
+    "title": "Lake Adventures",
+    "image": "/images/activities/Alpha-7.jpeg",
+    "category": "swimming",
+    "featured": false
+  },
+  {
+    "id": 16,
+    "title": "Nature Walks",
+    "image": "/images/activities/Alpha-1.jpeg",
+    "category": "nature",
+    "featured": true
+  },
+  {
+    "id": 17,
+    "title": "Botanical Gardens",
+    "image": "/images/activities/Alpha-2.jpeg",
+    "category": "nature",
+    "featured": false
+  },
+  {
+    "id": 18,
+    "title": "Scenic Views",
+    "image": "/images/activities/Alpha-3.jpeg",
+    "category": "nature",
+    "featured": false
+  }
+]

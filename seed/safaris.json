@@ -1,0 +1,54 @@
+[
+  {
+    "id": 1,
+    "title": "Maasai Mara Great Migration Safari",
+    "duration": "5 Days / 4 Nights",
+    "locations": ["Maasai Mara", "Nairobi"],
+    "highlights": ["Great Migration", "Big Five", "Hot Air Balloon", "Cultural Visits"],
+    "price": "$1,499",
+    "rating": 4.9,
+    "reviews": 127,
+    "image": "/images/safaris/Alpha-1.jpeg",
+    "featured": true,
+    "description": "Witness the greatest wildlife spectacle on earth - the Great Migration. Experience the Big Five in their natural habitat."
+  },
+  {
+    "id": 2,
+    "title": "Serengeti Wilderness Expedition",
+    "duration": "7 Days / 6 Nights",
+    "locations": ["Serengeti", "Ngorongoro"],
+    "highlights": ["Lion Tracking", "Wildebeest Crossing", "Luxury Tents", "Night Safaris"],
+    "price": "$2,199",
+    "rating": 4.8,
+    "reviews": 89,
+    "image": "/images/safaris/Alpha-2.jpeg",
+    "featured": true,
+    "description": "Explore the endless plains of the Serengeti, home to the Big Five and the spectacular river crossings."
+  },
+  {
+    "id": 3,
+    "title": "Amboseli Elephant Safari",
+    "duration": "4 Days / 3 Nights",
+    "locations": ["Amboseli", "Kilimanjaro View"],
+    "highlights": ["Elephant Herds", "Kilimanjaro Views", "Bird Watching", "Maasai Village"],
+    "price": "$899",
+    "rating": 4.7,
+    "reviews": 156,
+    "image": "/images/safaris/Alpha-3.jpeg",
+    "featured": false,
+    "description": "View majestic elephants against the backdrop of Mount Kilimanjaro. Perfect for photography enthusiasts."
+  },
+  {
+    "id": 4,
+    "title": "Lake Nakuru Flamingo Safari",
+    "duration": "3 Days / 2 Nights",
+    "locations": ["Lake Nakuru", "Lake Naivasha"],
+    "highlights": ["Flamingo Flocks", "Rhino Sanctuary", "Hells Gate Biking", "Boat Rides"],
+    "price": "$649",
+    "rating": 4.6,
+    "reviews": 93,
+    "image": "/images/safaris/Alpha-4.jpeg",
+    "featured": false,
+    "description": "Witness millions of flamingos painting the lake pink. See rhinos, giraffes, and buffaloes up close."
+  }
+]
